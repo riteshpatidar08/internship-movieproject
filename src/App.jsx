@@ -5,6 +5,7 @@ import Demo from './components/Demo';
 
 import { Routes, Route } from 'react-router-dom';
 import MovieDetails from './components/MovieDetails';
+import HomePage from './components/HomePage';
 function App() {
   const [totalResults, setTotalResults] = useState(0);
   return (
@@ -12,6 +13,7 @@ function App() {
       <Navbar totalResults={totalResults} />
 
       <Routes>
+        <Route path='/' element={<HomePage/>}/>
         <Route
           path="/movies"
           element={<Movies setTotalResults={setTotalResults} />}

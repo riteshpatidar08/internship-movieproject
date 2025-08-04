@@ -94,7 +94,7 @@ function Movies({ setTotalResults }) {
         </div>
 
         <Link
-        to={`/movies/${movie.imdbID}`}
+          to={`/movies/${movie.imdbID}`}
           className="w-full px-4 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-semibold transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg hover:shadow-xl flex items-center justify-center gap-2"
           onClick={() => {
             console.log('View details for:', movie.Title);
@@ -246,3 +246,5 @@ function Movies({ setTotalResults }) {
 }
 
 export default Movies;
+
+// https://github.com/riteshpatidar08/internship-movieproject
